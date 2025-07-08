@@ -1,1 +1,2 @@
 # Smart_Waste_Management_System
+# Microsoft_azure_function_implementation_documentation
